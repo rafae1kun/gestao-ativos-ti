@@ -1,0 +1,12 @@
+# Ambiente Virtual
+venv/
+.venv/
+__pycache__/
+
+# Banco de Dados Local (Dados de teste não vão pro git)
+ativos.db
+
+# Pastas criadas pelo PyInstaller
+build/
+dist/
+*.spec
